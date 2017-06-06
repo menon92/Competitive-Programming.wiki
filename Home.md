@@ -36,4 +36,4 @@ My hello world test
 ![Sublime Text 3](https://github.com/menon92/Competitive-programming/blob/master/sublime.png)
 
 
-** Happy coding **
+**Happy Coding :) **
