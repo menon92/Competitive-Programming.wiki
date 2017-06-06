@@ -1,6 +1,8 @@
-# C++ প্রোগ্রামিং করার জন্য Sublime Text কে প্রস্তুত করা । 
+# Prepare Sublime Text for C++ programming
 
-Open Sublime Text .
+We will write a C++ code in `Sublime Text` and try to run this code from Sublime Text. The program output will be shown in Ubuntu's  default `Genome Terminal` . 
+
+Open Sublime Text Editor.
 Go to `Tools->Build System->New Build System` . An `untitled.sublime-build` file will open . Now delete everything form this file and past the following code in that file.
 
 ```python
@@ -24,9 +26,10 @@ Named this file say `cpp.sublime-build` and save it.
 Now go to `Tools->Build System` and select `cpp` from the list. 
 
 Now,  
-* * * To compile program press `Ctrl + Shift + b` and select cpp 
 
-* * * To run program press `Ctrl + Shift + b` and select cpp Run
+* To compile program press `Ctrl + Shift + b` and select `cpp` 
+
+* To run program press `Ctrl + Shift + b` and select `cpp Run`
 
 My hello world test
 
