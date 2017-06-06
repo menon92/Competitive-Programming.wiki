@@ -19,6 +19,18 @@ Go to `Tools->Build System->New Build System` . An `untitled.sublime-build` file
   ]    
 }
 ```  
-Named this file say `cpp_compile.sublime-build` and save it.
+Named this file say `cpp.sublime-build` and save it.
 
-Now go to `Tools->Build System` and select `cpp_compile' form the list. Now to run any C++ source code from sublime text you have to press `Ctrl + B`.
+Now go to `Tools->Build System` and select `cpp` from the list. 
+
+Now,  
+* * * To compile program press `Ctrl + Shift + b` and select cpp 
+
+* * * To run program press `Ctrl + Shift + b` and select cpp Run
+
+My hello world test
+
+![Sublime Text 3](https://github.com/menon92/Competitive-programming/blob/master/sublime.png)
+
+
+** Happy coding **
